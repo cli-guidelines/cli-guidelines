@@ -1123,7 +1123,8 @@ Here’s a [list of POSIX standard env vars](https://pubs.opengroup.org/onlinepu
 
 - `NO_COLOR`, to disable color (see [Output](#output)) or `FORCE_COLOR` to enable it and ignore the detection logic
 - `DEBUG`, to enable more verbose output
-- `EDITOR`, if you need to prompt the user to edit a file or input more than a single line
+- `VISUAL` or `EDITOR`, if you need to prompt the user to edit a file or input more than a single line.
+  Prefer `VISUAL` when both are set, and fall back to `EDITOR` when `VISUAL` is unset or empty.
 - `HTTP_PROXY`, `HTTPS_PROXY`, `ALL_PROXY` and `NO_PROXY`, if you’re going to perform network operations
   (The HTTP library you’re using might already check for these.)
 - `SHELL`, if you need to open up an interactive session of the user's preferred shell
